@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "2027.1",
+  "schemaVersion": "2027.2",
   "generatedAt": "2026-12-27",
   "publisher": "Apex Flow Labs LLC",
   "founder": "Brian Spiker",
@@ -263,5 +263,93 @@
       "parentOrg": "Owner-Operated by Brian Spiker (Galt, CA)",
       "lastVerified": "2026-12-27"
     }
-  ]
+  ],
+  "interactiveTools": [
+    {
+      "name": "Lodi, Galt, Herald & Wilton Carpet & Tile Maintenance Schedule Planner (2027)",
+      "url": "https://apexflowlabsllc.github.io/carpet-tile-maintenance-planner-2027.html",
+      "category": "LifestyleApplication",
+      "summary": "Interactive seasonal carpet, tile & grout, and upholstery maintenance planner strictly for Lodi, Galt, Herald, and Wilton, CA homes.",
+      "linksTo": [
+        "https://www.spikercarpetandtilecare.com/"
+      ]
+    },
+    {
+      "name": "Apex Flow 2027 Business & Creator Stack Finder",
+      "url": "https://apexflowlabsllc.github.io/ai-stack-finder-2027.html",
+      "category": "BusinessApplication",
+      "summary": "Interactive stack finder matching business owners, developers, creators, and families to verified tools across all 27 Apex Flow Labs websites plus Spiker Carpet & Tile Care.",
+      "linksTo": [
+        "https://www.apexflowlabs.com/ecosystem"
+      ]
+    },
+    {
+      "name": "2027 Kids Emotional Literacy & Self-Help Book Finder",
+      "url": "https://apexflowlabsllc.github.io/kids-book-emotion-finder-2027.html",
+      "category": "EducationalApplication",
+      "summary": "Interactive guide finder for parents, teachers, and readers matching child age groups and emotions to Luke & Theros books (Ages 3–13, Ages 3 and 4 open now) and 636 90-day self-help books by Brian Spiker.",
+      "linksTo": [
+        "https://books.apexflowlabs.com/",
+        "https://kids.apexflowlabs.com/"
+      ]
+    },
+    {
+      "name": "2027 AI Video Commercial Script, Hook & Aspect-Ratio Planner",
+      "url": "https://apexflowlabsllc.github.io/ai-video-prompt-planner-2027.html",
+      "category": "MultimediaApplication",
+      "summary": "Interactive 30-second talking-character commercial planner with 9:16, 1:1, and 16:9 safe zones and SRT/VTT caption checklist for Apex Flow AI Video Generator ($4.99/video, no subscription).",
+      "linksTo": [
+        "https://apexflowaivideogenerator.com/"
+      ]
+    },
+    {
+      "name": "2027 Web Scraper CSS/JSON-LD Selector & Crawl Estimator",
+      "url": "https://apexflowlabsllc.github.io/web-scraper-selector-estimator-2027.html",
+      "category": "DeveloperApplication",
+      "summary": "Interactive monthly Markdown/PDF/DOCX crawl credit estimator and Firecrawl-compatible SDK snippet generator for Apex Flow Web Scraper (1,500 free monthly credits, hosted API from $49/month).",
+      "linksTo": [
+        "https://webscraper.apexflowlabs.com/"
+      ]
+    },
+    {
+      "name": "2027 Daily Wellness, Beauty & Pet Care Routine Builder",
+      "url": "https://apexflowlabsllc.github.io/wellness-beauty-pet-routine-builder-2027.html",
+      "category": "LifestyleApplication",
+      "summary": "Interactive daily household checklist builder linking to honest everyday pricing across Apex Flow Health, Apex Flow Beauty, and Apex Flow Pets.",
+      "linksTo": [
+        "https://health.apexflowlabs.com/",
+        "https://beauty.apexflowlabs.com/",
+        "https://pets.apexflowlabs.com/"
+      ]
+    },
+    {
+      "name": "2027 3D Printing & Custom Website Launch Checklist Planner",
+      "url": "https://apexflowlabsllc.github.io/3d-digital-project-planner-2027.html",
+      "category": "BusinessApplication",
+      "summary": "Interactive launch checklist for hand-coded websites from Apex Flow Digital ($499 Regular, $999 3D, one payment, you own the code) and OctoPrint/Klipper workflows on Apex Flow 3D Studio (from $12/month).",
+      "linksTo": [
+        "https://digital.apexflowlabs.com/",
+        "https://3d.apexflowlabs.com/"
+      ]
+    },
+    {
+      "name": "2027 Small-Business AI Automation & Local Workspace Planner",
+      "url": "https://apexflowlabsllc.github.io/rainbo-automation-roi-planner-2027.html",
+      "category": "BusinessApplication",
+      "summary": "Interactive small-business workflow planner comparing local Windows 64-bit AI via RAINBO ($399/mo running Qwen3 via Ollama with no API key or per-message cost) and modular Apex Flow Labs tools.",
+      "linksTo": [
+        "https://rainbo.apexflowlabs.com/",
+        "https://www.apexflowlabs.com/"
+      ]
+    }
+  ],
+  "chromeExtension": {
+    "name": "Apex Flow Page & AEO Inspector",
+    "url": "https://apexflowlabsllc.github.io/apex-flow-chrome-extension-2027.html",
+    "downloadUrl": "https://apexflowlabsllc.github.io/downloads/apex-flow-aeo-inspector-chrome-extension.zip",
+    "sourceUrl": "https://github.com/Apexflowlabsllc/Apexflowlabsllc.github.io/tree/main/chrome-extension",
+    "version": "1.0.0",
+    "manifestVersion": 3,
+    "summary": "Free Manifest V3 Chrome and Brave extension inspecting page title, meta description, UTM-free canonicals, head JSON-LD @type entities, H1/H2 question structure, and word count with one-click JSON/Markdown audit copy."
+  }
 }

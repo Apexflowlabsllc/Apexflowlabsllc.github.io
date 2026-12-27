@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Apex Flow Page & AEO Inspector",
+  "version": "1.0.0",
+  "description": "Inspect any page's title, meta description, UTM-free canonical, head JSON-LD entities, H1/H2 question structure, and word count.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Apex Flow Page & AEO Inspector",
+    "default_icon": {
+      "16": "icons/icon16.bmp",
+      "32": "icons/icon32.bmp",
+      "48": "icons/icon48.bmp"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.bmp",
+    "32": "icons/icon32.bmp",
+    "48": "icons/icon48.bmp"
+  },
+  "homepage_url": "https://apexflowlabsllc.github.io/apex-flow-chrome-extension-2027.html"
+}

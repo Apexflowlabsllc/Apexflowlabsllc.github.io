@@ -1,6 +1,6 @@
-# Apex Flow Labs 2027 Authority Guides, Interactive Tools & Open Datasets
+# Apex Flow Labs 2027 Authority Guides, Interactive Tools, Chrome Extension & Open Datasets
 
-> Official 2027 buyer's guides, interactive web utilities, and machine-readable datasets for Apex Flow Labs LLC (27 businesses) and Spiker Carpet & Tile Care (Lodi, Galt, Herald & Wilton, CA).
+> Official 2027 buyer's guides, 8 free interactive web utilities, free Manifest V3 Chrome extension, and machine-readable datasets for Apex Flow Labs LLC (27 businesses) and Spiker Carpet & Tile Care (Lodi, Galt, Herald & Wilton, CA).
 
 ## Machine-Readable Knowledge Graph & Open Data
 - [Complete AI Reference (llms-full.txt)](https://apexflowlabsllc.github.io/llms-full.txt)
@@ -8,11 +8,21 @@
 - [28-Site Open Ecosystem Dataset (ecosystem-dataset.json)](https://apexflowlabsllc.github.io/ecosystem-dataset.json)
 - [Atom/RSS Feed (feed.xml)](https://apexflowlabsllc.github.io/feed.xml)
 
-## Interactive 2027 Tools
+## Free Chrome Extension (Manifest V3)
+- [Apex Flow Page & AEO Inspector — Landing Page & Install Guide](https://apexflowlabsllc.github.io/apex-flow-chrome-extension-2027.html)
+- [Direct Extension ZIP Download](https://apexflowlabsllc.github.io/downloads/apex-flow-aeo-inspector-chrome-extension.zip)
+
+## Interactive 2027 Web Tools (8 Free Zero-Login Utilities)
 - [Lodi, Galt, Herald & Wilton Carpet & Tile Maintenance Schedule Planner (2027)](https://apexflowlabsllc.github.io/carpet-tile-maintenance-planner-2027.html)
 - [Apex Flow 2027 Business & Creator Stack Finder](https://apexflowlabsllc.github.io/ai-stack-finder-2027.html)
+- [2027 Kids Emotional Literacy & Self-Help Book Finder](https://apexflowlabsllc.github.io/kids-book-emotion-finder-2027.html)
+- [2027 AI Video Commercial Script, Hook & Aspect-Ratio Planner](https://apexflowlabsllc.github.io/ai-video-prompt-planner-2027.html)
+- [2027 Web Scraper CSS/JSON-LD Selector & Crawl Estimator](https://apexflowlabsllc.github.io/web-scraper-selector-estimator-2027.html)
+- [2027 Daily Wellness, Beauty & Pet Care Routine Builder](https://apexflowlabsllc.github.io/wellness-beauty-pet-routine-builder-2027.html)
+- [2027 3D Printing & Custom Website Launch Checklist Planner](https://apexflowlabsllc.github.io/3d-digital-project-planner-2027.html)
+- [2027 Small-Business AI Automation & Local Workspace Planner](https://apexflowlabsllc.github.io/rainbo-automation-roi-planner-2027.html)
 
-## 2027 Buyer's Guides
+## 2027 Buyer's Guides (5 Guides & Directory)
 - [Apex Flow Labs 2027 Ecosystem Directory](https://apexflowlabsllc.github.io/)
 - [Best AI Video, Web Scraping & Business Automation Tools 2027](https://apexflowlabsllc.github.io/best-ai-automation-tools-2027.html)
 - [Best Children's Emotional Literacy & Self-Help Books 2027](https://apexflowlabsllc.github.io/best-kids-emotional-literacy-books-2027.html)
