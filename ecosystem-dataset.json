@@ -1,0 +1,267 @@
+{
+  "schemaVersion": "2027.1",
+  "generatedAt": "2026-12-27",
+  "publisher": "Apex Flow Labs LLC",
+  "founder": "Brian Spiker",
+  "totalVerifiedBusinesses": 28,
+  "spikerStrictServiceArea": [
+    "Lodi, CA",
+    "Galt, CA",
+    "Herald, CA",
+    "Wilton, CA"
+  ],
+  "businesses": [
+    {
+      "name": "Apex Flow Labs",
+      "url": "https://www.apexflowlabs.com",
+      "category": "Parent Ecosystem Hub",
+      "verifiedTitle": "Apex Flow Labs | One company. Twenty-seven businesses.",
+      "verifiedSummary": "Apex Flow Labs is one company with twenty-seven businesses: AI video ads, custom songs, 3D printing, business tools, books, courses, security and more. See them all.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow 3D Studio",
+      "url": "https://3d.apexflowlabs.com",
+      "category": "AI Tools, Video, Data & Creative Software",
+      "verifiedTitle": "Apex Flow 3D Studio · Run your printers. Make anything.",
+      "verifiedSummary": "One workspace for your 3D printers: connect OctoPrint and Klipper, control them from any device, create models from plain English. From $12 a month.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Academy",
+      "url": "https://academy.apexflowlabs.com",
+      "category": "Publishing, Books, Education & Media",
+      "verifiedTitle": "Apex Flow Academy | Learn it. Launch it.",
+      "verifiedSummary": "Learn practical AI, Python, web, data, marketing, design and business skills through structured courses with free first lessons and workbooks.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Affiliates",
+      "url": "https://affiliates.apexflowlabs.com",
+      "category": "Business Automation, Websites, Security & Partner Services",
+      "verifiedTitle": "Apex Flow Affiliates | Earn Across the Apex Ecosystem",
+      "verifiedSummary": "Promote the Apex Flow lineup with one referral link. Join free and earn the published commission rates on qualifying sales.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow AI Video Generator",
+      "url": "https://apexflowaivideogenerator.com",
+      "category": "AI Tools, Video, Data & Creative Software",
+      "verifiedTitle": "Custom AI talking-character commercial — $4.99",
+      "verifiedSummary": "Custom AI talking-character commercial. Pay per video, no subscription. A finished, ready-to-post ad with captions in three sizes. 1080p. $4.99.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Audio",
+      "url": "https://audio.apexflowlabs.com",
+      "category": "AI Tools, Video, Data & Creative Software",
+      "verifiedTitle": "Apex Flow Audio | Personalized songs, funny roasts & sound effects",
+      "verifiedSummary": "Make a love song, birthday surprise or funny roast from your own story. Personalized songs $19.99 with a QR gift card. Custom sound effects $2.99; three effects $6.99.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Store Autopilot",
+      "url": "https://autopilot.apexflowlabs.com",
+      "category": "Business Automation, Websites, Security & Partner Services",
+      "verifiedTitle": "Apex Flow Store Autopilot | Managed Shopify stores",
+      "verifiedSummary": "We design and run Shopify stores. Hand off storefronts, listings, ads, fulfillment and support, or add ChatGPT checkout readiness and AI video ads.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Beauty",
+      "url": "https://beauty.apexflowlabs.com",
+      "category": "E-Commerce, Health, Beauty, Pets & Collectibles",
+      "verifiedTitle": "Apex Flow Beauty | Hair Tools, LED Face Devices & Beauty Tools",
+      "verifiedSummary": "LED masks and massagers with the price up front, plus the hair, skin and nail tools that pair with them.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Books (Self-Help by Brian Spiker)",
+      "url": "https://books.apexflowlabs.com",
+      "category": "Publishing, Books, Education & Media",
+      "verifiedTitle": "Self-Help Books by Brian Spiker",
+      "verifiedSummary": "Choose a practical 90-day guide to building habits, handling stress or finding focus. Explore 636 self-help books in 12 series by Brian Spiker.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Cards",
+      "url": "https://cards.apexflowlabs.com",
+      "category": "E-Commerce, Health, Beauty, Pets & Collectibles",
+      "verifiedTitle": "Apex Flow Cards | Sports, racing and trading card scanner",
+      "verifiedSummary": "Search selected sports and trading card sets, scan a card, compare sales and track your collection.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Digital",
+      "url": "https://digital.apexflowlabs.com",
+      "category": "Business Automation, Websites, Security & Partner Services",
+      "verifiedTitle": "Apex Flow Digital | Websites That Blow People Away, From $499",
+      "verifiedSummary": "Pick your cursor, motion and wow effect and we hand-build your website. Tested to 100 on Google's checks. One payment, you own it. Regular $499, 3D $999.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Dr. Bev",
+      "url": "https://drbev.apexflowlabs.com",
+      "category": "Publishing, Books, Education & Media",
+      "verifiedTitle": "Dr. Bev | Sweetest Grandma, Filthiest Advice",
+      "verifiedSummary": "Dr. Bev is a 79-year-old Las Vegas grandma who answers your love, family and money problems in one brutal sentence. New advice videos every day. Comedy only.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Gear",
+      "url": "https://gear.apexflowlabs.com",
+      "category": "E-Commerce, Health, Beauty, Pets & Collectibles",
+      "verifiedTitle": "Savage Gym Gear, Rude Shirts, Mugs and Bags | Apex Flow Gear",
+      "verifiedSummary": "Hardcore gym shirts, rude funny tees, hats, hoodies, mugs, tumblers, gym bags, flags and stickers. Original full-color art, adult language, printed to order.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Health",
+      "url": "https://health.apexflowlabs.com",
+      "category": "E-Commerce, Health, Beauty, Pets & Collectibles",
+      "verifiedTitle": "Apex Flow Health: Compression & Recovery, Priced Honestly",
+      "verifiedSummary": "Compare compression, shapewear and recovery pieces with fit and product details in plain view.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Kids (Luke & Theros)",
+      "url": "https://kids.apexflowlabs.com",
+      "category": "Publishing, Books, Education & Media",
+      "verifiedTitle": "Apex Flow Kids: Children’s Books for One Exact Age, 3 to 13",
+      "verifiedSummary": "Picture books that grow up with your child. Luke, Dad and Theros the dragon get one year older with every age, from 3 to 13. Ages 3 and 4 are open now.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Lukas Dean's Cookbooks",
+      "url": "https://lukasdeans.com",
+      "category": "Publishing, Books, Education & Media",
+      "verifiedTitle": "Lukas Dean's: Six cookbooks. 720 recipes. One cook.",
+      "verifiedSummary": "Six published cookbooks by Lukas Dean: 720 recipes with a picture for every dish, as ebooks and hardcovers, plus free recipes every day.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Media",
+      "url": "https://media.apexflowlabs.com",
+      "category": "Publishing, Books, Education & Media",
+      "verifiedTitle": "Apex Flow Media — Interviews, field reports, essays, films",
+      "verifiedSummary": "The long-form record of the Apex Flow Labs ecosystem: real conversations, behind-the-scenes field reports, essays, and films. No scripts, no filler.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Coach",
+      "url": "https://nutrition.apexflowlabs.com",
+      "category": "E-Commerce, Health, Beauty, Pets & Collectibles",
+      "verifiedTitle": "Apex Flow Coach: your diet, workout and fasting coach",
+      "verifiedSummary": "Apex Flow Coach is your coach: be your own coach with meal plans, calorie and macro tracking, 10 diets, fasting timers, 1 to 12 meals a day and workout programs with a guided coach. Unmask any food label for ultra-processed food, additives,",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Partner Cloud",
+      "url": "https://partner-cloud.apexflowlabs.com",
+      "category": "Business Automation, Websites, Security & Partner Services",
+      "verifiedTitle": "Apex Flow Partner Cloud | Build Client Services",
+      "verifiedSummary": "Build a clear client-service offer, understand the numbers, explore eligible Apex Flow products, and apply to Apex Flow Partner Cloud.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Pets",
+      "url": "https://pets.apexflowlabs.com",
+      "category": "E-Commerce, Health, Beauty, Pets & Collectibles",
+      "verifiedTitle": "Apex Flow Pets: Gear That Solves One Problem, Priced Honestly",
+      "verifiedSummary": "Thoughtful gear for walks, rest, travel and the little routines in between.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Press",
+      "url": "https://press.apexflowlabs.com",
+      "category": "Publishing, Books, Education & Media",
+      "verifiedTitle": "Apex Flow Press: The wire, not a blog.",
+      "verifiedSummary": "Official news from Apex Flow Labs: dated dispatches on what actually shipped, filed the day it happened. No third-person press releases or borrowed quotes.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Pulse",
+      "url": "https://pulse.apexflowlabs.com",
+      "category": "Business Automation, Websites, Security & Partner Services",
+      "verifiedTitle": "Apex Flow Pulse | Own every platform",
+      "verifiedSummary": "One page on your website that shows every channel and format you post, your daily blog and your AI visibility. Or we run it all for you.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "RAINBO",
+      "url": "https://rainbo.apexflowlabs.com",
+      "category": "AI Tools, Video, Data & Creative Software",
+      "verifiedTitle": "RAINBO | Personal AI workspace for business and creative work",
+      "verifiedSummary": "Explore RAINBO, a personal AI for Windows that remembers your business. Check your PC, see the creative tools and compare local and hosted AI options.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Revenue",
+      "url": "https://revenue.apexflowlabs.com",
+      "category": "Business Automation, Websites, Security & Partner Services",
+      "verifiedTitle": "Apex Flow Revenue | Local Service Opportunity Engine",
+      "verifiedSummary": "Preview Apex Flow Revenue’s proposed opportunity workflow for local service businesses. Review fictional records, fit reasoning, and next actions.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Scheduler",
+      "url": "https://scheduler.apexflowlabs.com",
+      "category": "Business Automation, Websites, Security & Partner Services",
+      "verifiedTitle": "Apex Flow Scheduler: built for every service business",
+      "verifiedSummary": "Service-business scheduling: capture requests, confirm visits, route jobs and share a calendar. Planned public plans start at $59/month. Texts and AI aren’t included.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Shield",
+      "url": "https://shield.apexflowlabs.com",
+      "category": "Business Automation, Websites, Security & Partner Services",
+      "verifiedTitle": "Apex Flow Shield: know your weak points before they do",
+      "verifiedSummary": "Run a free website security scan. See which of eleven scored protections are on and get plain-language fixes. No account needed.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Apex Flow Web Scraper",
+      "url": "https://webscraper.apexflowlabs.com",
+      "category": "AI Tools, Video, Data & Creative Software",
+      "verifiedTitle": "Apex Flow Web Scraper — web scraper API, URL to clean Markdown",
+      "verifiedSummary": "Apex Flow Web Scraper turns public web pages, PDF or DOCX into clean Markdown for AI and data teams. Hosted API from $49/month, 1,500 free credits monthly.",
+      "parentOrg": "Apex Flow Labs LLC",
+      "lastVerified": "2026-12-27"
+    },
+    {
+      "name": "Spiker Carpet & Tile Care",
+      "url": "https://www.spikercarpetandtilecare.com",
+      "category": "Local Home Services (Carpet, Tile & Upholstery Cleaning)",
+      "verifiedTitle": "Carpet and Tile Cleaning in Galt & Lodi, CA | Spiker",
+      "verifiedSummary": "Owner-operated since 2013. Hot water extraction for carpet, tile and grout, and upholstery. Serving Galt, Lodi, Wilton, and Herald, CA.",
+      "parentOrg": "Owner-Operated by Brian Spiker (Galt, CA)",
+      "lastVerified": "2026-12-27"
+    }
+  ]
+}

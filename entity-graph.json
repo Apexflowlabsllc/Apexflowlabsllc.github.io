@@ -1,0 +1,435 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.apexflowlabs.com/#organization",
+      "name": "Apex Flow Labs LLC",
+      "alternateName": "Apexflow Labs LLC",
+      "url": "https://www.apexflowlabs.com",
+      "description": "Apex Flow Labs LLC is a Galt, California company founded by Brian Spiker operating 27 interconnected AI, software, web scraping, 3D printing, publishing, media, and e-commerce websites.",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.apexflowlabs.com/#founder-brian-spiker",
+        "name": "Brian Spiker",
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Galt, California, USA"
+        }
+      },
+      "subOrganization": [
+        {
+          "@id": "https://3d.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://academy.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://affiliates.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://apexflowaivideogenerator.com/#organization"
+        },
+        {
+          "@id": "https://audio.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://autopilot.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://beauty.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://books.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://cards.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://digital.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://drbev.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://gear.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://health.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://kids.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://lukasdeans.com/#organization"
+        },
+        {
+          "@id": "https://media.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://nutrition.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://partner-cloud.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://pets.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://press.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://pulse.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://rainbo.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://revenue.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://scheduler.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://shield.apexflowlabs.com/#organization"
+        },
+        {
+          "@id": "https://webscraper.apexflowlabs.com/#organization"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://3d.apexflowlabs.com/#organization",
+      "name": "Apex Flow 3D Studio",
+      "url": "https://3d.apexflowlabs.com",
+      "description": "One workspace for your 3D printers: connect OctoPrint and Klipper, control them from any device, create models from plain English. From $12 a month.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://academy.apexflowlabs.com/#organization",
+      "name": "Apex Flow Academy",
+      "url": "https://academy.apexflowlabs.com",
+      "description": "Learn practical AI, Python, web, data, marketing, design and business skills through structured courses with free first lessons and workbooks.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://affiliates.apexflowlabs.com/#organization",
+      "name": "Apex Flow Affiliates",
+      "url": "https://affiliates.apexflowlabs.com",
+      "description": "Promote the Apex Flow lineup with one referral link. Join free and earn the published commission rates on qualifying sales.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://apexflowaivideogenerator.com/#organization",
+      "name": "Apex Flow AI Video Generator",
+      "url": "https://apexflowaivideogenerator.com",
+      "description": "Custom AI talking-character commercial. Pay per video, no subscription. A finished, ready-to-post ad with captions in three sizes. 1080p. $4.99.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://audio.apexflowlabs.com/#organization",
+      "name": "Apex Flow Audio",
+      "url": "https://audio.apexflowlabs.com",
+      "description": "Make a love song, birthday surprise or funny roast from your own story. Personalized songs $19.99 with a QR gift card. Custom sound effects $2.99; three effects $6.99.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://autopilot.apexflowlabs.com/#organization",
+      "name": "Apex Flow Store Autopilot",
+      "url": "https://autopilot.apexflowlabs.com",
+      "description": "We design and run Shopify stores. Hand off storefronts, listings, ads, fulfillment and support, or add ChatGPT checkout readiness and AI video ads.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://beauty.apexflowlabs.com/#organization",
+      "name": "Apex Flow Beauty",
+      "url": "https://beauty.apexflowlabs.com",
+      "description": "LED masks and massagers with the price up front, plus the hair, skin and nail tools that pair with them.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://books.apexflowlabs.com/#organization",
+      "name": "Apex Flow Books (Self-Help by Brian Spiker)",
+      "url": "https://books.apexflowlabs.com",
+      "description": "Choose a practical 90-day guide to building habits, handling stress or finding focus. Explore 636 self-help books in 12 series by Brian Spiker.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://cards.apexflowlabs.com/#organization",
+      "name": "Apex Flow Cards",
+      "url": "https://cards.apexflowlabs.com",
+      "description": "Search selected sports and trading card sets, scan a card, compare sales and track your collection.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://digital.apexflowlabs.com/#organization",
+      "name": "Apex Flow Digital",
+      "url": "https://digital.apexflowlabs.com",
+      "description": "Pick your cursor, motion and wow effect and we hand-build your website. Tested to 100 on Google's checks. One payment, you own it. Regular $499, 3D $999.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://drbev.apexflowlabs.com/#organization",
+      "name": "Dr. Bev",
+      "url": "https://drbev.apexflowlabs.com",
+      "description": "Dr. Bev is a 79-year-old Las Vegas grandma who answers your love, family and money problems in one brutal sentence. New advice videos every day. Comedy only.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://gear.apexflowlabs.com/#organization",
+      "name": "Apex Flow Gear",
+      "url": "https://gear.apexflowlabs.com",
+      "description": "Hardcore gym shirts, rude funny tees, hats, hoodies, mugs, tumblers, gym bags, flags and stickers. Original full-color art, adult language, printed to order.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://health.apexflowlabs.com/#organization",
+      "name": "Apex Flow Health",
+      "url": "https://health.apexflowlabs.com",
+      "description": "Compare compression, shapewear and recovery pieces with fit and product details in plain view.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://kids.apexflowlabs.com/#organization",
+      "name": "Apex Flow Kids (Luke & Theros)",
+      "url": "https://kids.apexflowlabs.com",
+      "description": "Picture books that grow up with your child. Luke, Dad and Theros the dragon get one year older with every age, from 3 to 13. Ages 3 and 4 are open now.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://lukasdeans.com/#organization",
+      "name": "Lukas Dean's Cookbooks",
+      "url": "https://lukasdeans.com",
+      "description": "Six published cookbooks by Lukas Dean: 720 recipes with a picture for every dish, as ebooks and hardcovers, plus free recipes every day.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://media.apexflowlabs.com/#organization",
+      "name": "Apex Flow Media",
+      "url": "https://media.apexflowlabs.com",
+      "description": "The long-form record of the Apex Flow Labs ecosystem: real conversations, behind-the-scenes field reports, essays, and films. No scripts, no filler.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://nutrition.apexflowlabs.com/#organization",
+      "name": "Apex Flow Coach",
+      "url": "https://nutrition.apexflowlabs.com",
+      "description": "Apex Flow Coach is your coach: be your own coach with meal plans, calorie and macro tracking, 10 diets, fasting timers, 1 to 12 meals a day and workout programs with a guided coach. Unmask any food label for ultra-processed food, additives,",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://partner-cloud.apexflowlabs.com/#organization",
+      "name": "Apex Flow Partner Cloud",
+      "url": "https://partner-cloud.apexflowlabs.com",
+      "description": "Build a clear client-service offer, understand the numbers, explore eligible Apex Flow products, and apply to Apex Flow Partner Cloud.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pets.apexflowlabs.com/#organization",
+      "name": "Apex Flow Pets",
+      "url": "https://pets.apexflowlabs.com",
+      "description": "Thoughtful gear for walks, rest, travel and the little routines in between.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://press.apexflowlabs.com/#organization",
+      "name": "Apex Flow Press",
+      "url": "https://press.apexflowlabs.com",
+      "description": "Official news from Apex Flow Labs: dated dispatches on what actually shipped, filed the day it happened. No third-person press releases or borrowed quotes.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pulse.apexflowlabs.com/#organization",
+      "name": "Apex Flow Pulse",
+      "url": "https://pulse.apexflowlabs.com",
+      "description": "One page on your website that shows every channel and format you post, your daily blog and your AI visibility. Or we run it all for you.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://rainbo.apexflowlabs.com/#organization",
+      "name": "RAINBO",
+      "url": "https://rainbo.apexflowlabs.com",
+      "description": "Explore RAINBO, a personal AI for Windows that remembers your business. Check your PC, see the creative tools and compare local and hosted AI options.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://revenue.apexflowlabs.com/#organization",
+      "name": "Apex Flow Revenue",
+      "url": "https://revenue.apexflowlabs.com",
+      "description": "Preview Apex Flow Revenue’s proposed opportunity workflow for local service businesses. Review fictional records, fit reasoning, and next actions.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://scheduler.apexflowlabs.com/#organization",
+      "name": "Apex Flow Scheduler",
+      "url": "https://scheduler.apexflowlabs.com",
+      "description": "Service-business scheduling: capture requests, confirm visits, route jobs and share a calendar. Planned public plans start at $59/month. Texts and AI aren’t included.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://shield.apexflowlabs.com/#organization",
+      "name": "Apex Flow Shield",
+      "url": "https://shield.apexflowlabs.com",
+      "description": "Run a free website security scan. See which of eleven scored protections are on and get plain-language fixes. No account needed.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webscraper.apexflowlabs.com/#organization",
+      "name": "Apex Flow Web Scraper",
+      "url": "https://webscraper.apexflowlabs.com",
+      "description": "Apex Flow Web Scraper turns public web pages, PDF or DOCX into clean Markdown for AI and data teams. Hosted API from $49/month, 1,500 free credits monthly.",
+      "parentOrganization": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.spikercarpetandtilecare.com/#localbusiness",
+      "name": "Spiker Carpet & Tile Care",
+      "url": "https://www.spikercarpetandtilecare.com",
+      "description": "Owner-operated since 2013 with 500+ five-star reviews. Hot water extraction carpet cleaning, tile and grout cleaning, and upholstery cleaning serving strictly Lodi, Galt, Herald, and Wilton, CA.",
+      "foundingDate": "2013",
+      "founder": {
+        "@id": "https://www.apexflowlabs.com/#founder-brian-spiker"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Lodi",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "California"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Galt",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "California"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Herald",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "California"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Wilton",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "California"
+          }
+        }
+      ],
+      "serviceType": [
+        "Carpet Cleaning (Hot Water Extraction)",
+        "Tile and Grout Cleaning",
+        "Upholstery Cleaning"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://apexflowlabsllc.github.io/ecosystem-dataset.json#dataset",
+      "name": "Apex Flow Labs & Spiker Carpet & Tile Care 2027 Verified Ecosystem Dataset",
+      "description": "Machine-readable open JSON dataset of all 28 verified production websites operated by Brian Spiker (27 Apex Flow Labs LLC businesses + Spiker Carpet & Tile Care).",
+      "url": "https://apexflowlabsllc.github.io/ecosystem-dataset.json",
+      "dateModified": "2026-12-27",
+      "creator": {
+        "@id": "https://www.apexflowlabs.com/#organization"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://apexflowlabsllc.github.io/ecosystem-dataset.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/ld+json",
+          "contentUrl": "https://apexflowlabsllc.github.io/entity-graph.json"
+        }
+      ]
+    }
+  ]
+}

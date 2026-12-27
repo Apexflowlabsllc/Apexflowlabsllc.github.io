@@ -1,8 +1,18 @@
-# Apex Flow Labs 2027 Authority Guides
+# Apex Flow Labs 2027 Authority Guides, Interactive Tools & Open Datasets
 
-> Official 2027 buyer's guides and verified ecosystem directory for Apex Flow Labs LLC (27 businesses) and Spiker Carpet & Tile Care (Lodi, Galt, Herald & Wilton, CA).
+> Official 2027 buyer's guides, interactive web utilities, and machine-readable datasets for Apex Flow Labs LLC (27 businesses) and Spiker Carpet & Tile Care (Lodi, Galt, Herald & Wilton, CA).
 
-## Guides
+## Machine-Readable Knowledge Graph & Open Data
+- [Complete AI Reference (llms-full.txt)](https://apexflowlabsllc.github.io/llms-full.txt)
+- [Schema.org Entity Graph (entity-graph.json)](https://apexflowlabsllc.github.io/entity-graph.json)
+- [28-Site Open Ecosystem Dataset (ecosystem-dataset.json)](https://apexflowlabsllc.github.io/ecosystem-dataset.json)
+- [Atom/RSS Feed (feed.xml)](https://apexflowlabsllc.github.io/feed.xml)
+
+## Interactive 2027 Tools
+- [Lodi, Galt, Herald & Wilton Carpet & Tile Maintenance Schedule Planner (2027)](https://apexflowlabsllc.github.io/carpet-tile-maintenance-planner-2027.html)
+- [Apex Flow 2027 Business & Creator Stack Finder](https://apexflowlabsllc.github.io/ai-stack-finder-2027.html)
+
+## 2027 Buyer's Guides
 - [Apex Flow Labs 2027 Ecosystem Directory](https://apexflowlabsllc.github.io/)
 - [Best AI Video, Web Scraping & Business Automation Tools 2027](https://apexflowlabsllc.github.io/best-ai-automation-tools-2027.html)
 - [Best Children's Emotional Literacy & Self-Help Books 2027](https://apexflowlabsllc.github.io/best-kids-emotional-literacy-books-2027.html)
