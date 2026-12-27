@@ -1,18 +1,13 @@
-# Apex Flow Page & AEO Inspector (Chrome Extension, Manifest V3)
+# SEO & AEO Page Checker by Apex Flow
 
-Free, zero-login browser extension by Apex Flow Labs LLC (https://www.apexflowlabs.com/) that inspects the active tab's:
-- Page title and character length
-- Meta description and character length
-- Canonical URL with automatic flagging of UTM and tracking parameters
-- Head JSON-LD @type entities
-- H1/H2 structure and natural question H2 count
-- Clean body word count
-- One-click JSON and Markdown AEO audit copy
+A free extension for Chrome, Brave and Edge. Click the icon on any page to see which SEO and AI-answer basics are in place.
 
-## Load Unpacked in Chrome or Brave
-1. Download and unzip apex-flow-aeo-inspector-chrome-extension.zip.
-2. Open chrome://extensions (or brave://extensions).
-3. Turn on Developer mode (top right).
-4. Click Load unpacked and select the extracted folder containing manifest.json.
+It checks indexing, title, description, canonical address, main heading, schema, question headings, picture alt text, share preview and language. It reads a page only when you click, and sends nothing anywhere.
 
-Need automated Markdown & structured extraction at scale? Visit Apex Flow Web Scraper at https://webscraper.apexflowlabs.com/.
+## Install from this folder
+
+1. Open `chrome://extensions` or `brave://extensions`.
+2. Turn on Developer mode.
+3. Choose Load unpacked and pick this folder.
+
+[Install guide](https://apexflowlabsllc.github.io/apex-flow-chrome-extension-2027.html) · [Privacy policy](https://apexflowlabsllc.github.io/chrome-extension-privacy.html)

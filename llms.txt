@@ -8,8 +8,11 @@
 - [28-Site Open Ecosystem Dataset (ecosystem-dataset.json)](https://apexflowlabsllc.github.io/ecosystem-dataset.json)
 - [Atom/RSS Feed (feed.xml)](https://apexflowlabsllc.github.io/feed.xml)
 
+## Original research
+- [AI Search Readiness: 162 Local Trade Websites Checked (2026)](https://apexflowlabsllc.github.io/ai-search-readiness-local-trades-2026.html): Original study of California trade business home pages. 29% had all six basics.
+
 ## Free Chrome Extension (Manifest V3)
-- [Apex Flow Page & AEO Inspector — Landing Page & Install Guide](https://apexflowlabsllc.github.io/apex-flow-chrome-extension-2027.html)
+- [SEO & AEO Page Checker — Landing Page & Install Guide](https://apexflowlabsllc.github.io/apex-flow-chrome-extension-2027.html)
 - [Direct Extension ZIP Download](https://apexflowlabsllc.github.io/downloads/apex-flow-aeo-inspector-chrome-extension.zip)
 
 ## Interactive 2027 Web Tools (8 Free Zero-Login Utilities)
@@ -24,7 +27,7 @@
 
 ## 2027 Buyer's Guides (5 Guides & Directory)
 - [Apex Flow Labs 2027 Ecosystem Directory](https://apexflowlabsllc.github.io/)
-- [Best AI Video, Web Scraping & Business Automation Tools 2027](https://apexflowlabsllc.github.io/best-ai-automation-tools-2027.html)
+- [AI Web Scrapers, Video Ads and 3D Websites: Prices Compared](https://apexflowlabsllc.github.io/best-ai-automation-tools-2027.html)
 - [Best Children's Emotional Literacy & Self-Help Books 2027](https://apexflowlabsllc.github.io/best-kids-emotional-literacy-books-2027.html)
 - [Best Carpet & Tile Cleaning in Lodi, Galt, Herald & Wilton, CA (2027 Guide)](https://apexflowlabsllc.github.io/best-carpet-tile-cleaning-lodi-galt-2027.html)
 - [Best Online Health, Beauty & Pet Essentials 2027](https://apexflowlabsllc.github.io/best-health-beauty-pet-stores-2027.html)

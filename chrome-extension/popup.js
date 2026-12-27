@@ -1,162 +1,129 @@
-let lastReport = null;
+let report = null;
 
-function inspectPageInTab() {
-  const title = (document.title || "").trim();
-  const metaDescEl = document.querySelector('meta[name="description"]');
-  const metaDescription = metaDescEl ? (metaDescEl.getAttribute("content") || "").trim() : "";
-  const canonicalEl = document.querySelector('link[rel="canonical"]');
-  const canonical = canonicalEl ? (canonicalEl.getAttribute("href") || "").trim() : "";
+// Runs inside the page the person is looking at. Reads only, changes nothing.
+function readPage() {
+  const attr = (sel, name) => {
+    const el = document.querySelector(sel);
+    return el ? (el.getAttribute(name) || "").trim() : "";
+  };
+  const texts = (sel) => Array.from(document.querySelectorAll(sel)).map((el) => (el.innerText || el.textContent || "").replace(/\s+/g, " ").trim()).filter(Boolean);
 
-  const trackingKeys = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "fbclid", "gclid"];
-  let canonicalHasUtm = false;
-  let canonicalFlags = [];
-  if (canonical) {
+  const types = new Set();
+  let badSchema = 0;
+  const walk = (node) => {
+    if (!node || typeof node !== "object") return;
+    if (Array.isArray(node)) { node.forEach(walk); return; }
+    if (node["@type"]) [].concat(node["@type"]).forEach((t) => types.add(String(t)));
+    Object.keys(node).forEach((k) => walk(node[k]));
+  };
+  const blocks = document.querySelectorAll('script[type="application/ld+json"]');
+  blocks.forEach((b) => { try { walk(JSON.parse(b.textContent)); } catch (e) { badSchema += 1; } });
+
+  const canonicalRaw = attr('link[rel="canonical"]', "href");
+  let canonical = "";
+  let tracking = [];
+  if (canonicalRaw) {
     try {
-      const parsed = new URL(canonical, location.href);
-      for (const k of trackingKeys) {
-        if (parsed.searchParams.has(k)) {
-          canonicalHasUtm = true;
-          canonicalFlags.push(k);
-        }
-      }
-    } catch (e) {
-      canonicalFlags.push("invalid-url");
-    }
+      const u = new URL(canonicalRaw, location.href);
+      canonical = u.href;
+      tracking = Array.from(u.searchParams.keys()).filter((k) => /^(utm_|fbclid|gclid|msclkid)/i.test(k));
+    } catch (e) { canonical = ""; }
   }
-
-  const headJsonLdNodes = Array.from(document.querySelectorAll('head script[type="application/ld+json"]'));
-  const schemaTypes = [];
-  const schemaErrors = [];
-
-  function collectTypes(obj) {
-    if (!obj || typeof obj !== "object") return;
-    if (Array.isArray(obj)) {
-      obj.forEach(collectTypes);
-      return;
-    }
-    if (obj["@type"]) {
-      if (Array.isArray(obj["@type"])) {
-        obj["@type"].forEach((t) => schemaTypes.push(String(t)));
-      } else {
-        schemaTypes.push(String(obj["@type"]));
-      }
-    }
-    if (obj["@graph"]) collectTypes(obj["@graph"]);
-  }
-
-  headJsonLdNodes.forEach((node, idx) => {
-    try {
-      const data = JSON.parse(node.textContent || "");
-      collectTypes(data);
-    } catch (err) {
-      schemaErrors.push("head-script-" + (idx + 1));
-    }
-  });
-
-  const h1s = Array.from(document.querySelectorAll("h1")).map((el) => (el.textContent || "").trim()).filter(Boolean);
-  const h2s = Array.from(document.querySelectorAll("h2")).map((el) => (el.textContent || "").trim()).filter(Boolean);
-  const qPrefix = /^(what|how|why|when|where|which|who|can|does|do|is|are|should|will)\b/i;
-  const questionH2s = h2s.filter((text) => text.endsWith("?") || qPrefix.test(text));
-
-  const bodyText = (document.body ? document.body.innerText : "") || "";
-  const words = bodyText.trim() ? bodyText.trim().split(/\s+/).length : 0;
-
+  const images = Array.from(document.images);
+  const body = document.body ? document.body.innerText.trim() : "";
+  const h2 = texts("h2");
   return {
     url: location.href,
-    inspectedAt: new Date().toISOString(),
-    title,
-    titleLength: title.length,
-    metaDescription,
-    metaDescriptionLength: metaDescription.length,
-    canonical,
-    canonicalHasUtm,
-    canonicalFlags,
-    headJsonLdCount: headJsonLdNodes.length,
-    headSchemaTypes: Array.from(new Set(schemaTypes)),
-    headSchemaErrors: schemaErrors,
-    h1Count: h1s.length,
-    h1Text: h1s.slice(0, 3),
-    h2Count: h2s.length,
-    questionH2Count: questionH2s.length,
-    questionH2Samples: questionH2s.slice(0, 5),
-    wordCount: words
+    title: (document.title || "").trim(),
+    description: attr('meta[name="description" i]', "content"),
+    canonicalRaw, canonical, tracking,
+    robots: [attr('meta[name="robots" i]', "content"), attr('meta[name="googlebot" i]', "content")].filter(Boolean).join(", "),
+    lang: (document.documentElement.getAttribute("lang") || "").trim(),
+    ogTitle: attr('meta[property="og:title"]', "content"),
+    ogImage: attr('meta[property="og:image"]', "content"),
+    schemaBlocks: blocks.length, schemaTypes: Array.from(types), badSchema,
+    h1: texts("h1"), h2Count: h2.length,
+    questions: h2.concat(texts("h3"), texts("summary")).filter((t) => t.endsWith("?")).length,
+    images: images.length, noAlt: images.filter((i) => !i.hasAttribute("alt")).length,
+    words: body ? body.split(/\s+/).length : 0
   };
 }
 
-function escapeHtml(str) {
-  return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+// Each check: name, result (ok, fix, note) and a plain sentence.
+function judge(p) {
+  const out = [];
+  const add = (name, result, detail) => out.push({ name, result, detail });
+  const noindex = /noindex|none/i.test(p.robots);
+  add("Can be indexed", noindex ? "fix" : "ok", noindex ? "This page tells search engines to stay away (" + p.robots + ")." : "No noindex tag in the page.");
+  add("Title", !p.title ? "fix" : p.title.length > 65 ? "note" : "ok", p.title ? p.title.length + " characters: " + p.title : "Missing.");
+  add("Description", !p.description ? "fix" : p.description.length > 165 || p.description.length < 50 ? "note" : "ok", p.description ? p.description.length + " characters: " + p.description : "Missing.");
+  add("Main address (canonical)", !p.canonical ? "fix" : p.tracking.length ? "fix" : "ok", !p.canonicalRaw ? "Missing." : !p.canonical ? "Not a valid address: " + p.canonicalRaw : p.tracking.length ? "Has tracking tags: " + p.tracking.join(", ") : p.canonical);
+  add("Main heading (H1)", p.h1.length === 1 ? "ok" : p.h1.length ? "note" : "fix", p.h1.length === 1 ? p.h1[0] : p.h1.length ? p.h1.length + " main headings on this page." : "Missing.");
+  add("Schema", p.badSchema ? "fix" : p.schemaTypes.length ? "ok" : "fix", p.badSchema ? p.badSchema + " schema block has broken code." : p.schemaTypes.length ? p.schemaTypes.join(", ") : "None found.");
+  add("Questions answered", p.questions ? "ok" : "note", p.questions ? p.questions + " question headings an AI answer can quote." : "No question headings found.");
+  add("Picture descriptions", p.noAlt ? "fix" : "ok", p.images ? (p.noAlt ? p.noAlt + " of " + p.images + " pictures have no alt attribute." : "All " + p.images + " pictures have an alt attribute.") : "No pictures on this page.");
+  add("Share preview", p.ogTitle && p.ogImage ? "ok" : "note", p.ogTitle && p.ogImage ? "Title and picture are set." : "Missing " + [!p.ogTitle && "og:title", !p.ogImage && "og:image"].filter(Boolean).join(" and ") + ".");
+  add("Page language", p.lang ? "ok" : "fix", p.lang ? p.lang : "Missing.");
+  add("Words on the page", "info", p.words.toLocaleString("en-US"));
+  return out;
 }
 
-function renderReport(r) {
-  const out = document.getElementById("output");
-  const canonStatus = !r.canonical
-    ? '<span class="err">Missing canonical</span>'
-    : r.canonicalHasUtm
-      ? '<span class="err">UTM/tracking params found: ' + escapeHtml(r.canonicalFlags.join(", ")) + "</span>"
-      : '<span class="ok">Clean (UTM-free)</span>';
-  const schemaStatus = r.headSchemaTypes.length
-    ? '<span class="ok">' + escapeHtml(r.headSchemaTypes.join(", ")) + "</span>"
-    : '<span class="warn">None in &lt;head&gt;</span>';
+const LABEL = { ok: "OK", fix: "FIX", note: "LOOK", info: "INFO" };
+const STYLE = { ok: "ok", fix: "err", note: "warn", info: "label" };
 
-  out.innerHTML =
-    '<div class="grid">' +
-      '<div class="stat"><span class="label">Word Count</span><strong>' + r.wordCount + "</strong></div>" +
-      '<div class="stat"><span class="label">Head JSON-LD</span><strong>' + r.headJsonLdCount + " blocks</strong></div>" +
-      '<div class="stat"><span class="label">H1 / H2</span><strong>' + r.h1Count + " / " + r.h2Count + "</strong></div>" +
-      '<div class="stat"><span class="label">Question H2s</span><strong>' + r.questionH2Count + "</strong></div>" +
-    "</div>" +
-    '<div class="card"><div class="label">Title (' + r.titleLength + ' chars)</div><div class="val">' + (escapeHtml(r.title) || '<span class="err">Missing</span>') + "</div></div>" +
-    '<div class="card"><div class="label">Meta Description (' + r.metaDescriptionLength + ' chars)</div><div class="val">' + (escapeHtml(r.metaDescription) || '<span class="warn">Missing</span>') + "</div></div>" +
-    '<div class="card"><div class="label">Canonical URL (' + canonStatus + ')</div><div class="val">' + (escapeHtml(r.canonical) || "-") + "</div></div>" +
-    '<div class="card"><div class="label">Head JSON-LD @type Entities</div><div class="val">' + schemaStatus + (r.headSchemaErrors.length ? '<div class="err">Parse errors: ' + escapeHtml(r.headSchemaErrors.join(", ")) + "</div>" : "") + "</div></div>";
+function el(tag, cls, text) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text !== undefined) n.textContent = text;
+  return n;
 }
 
-function toMarkdown(r) {
-  return [
-    "# AEO & SEO Page Audit",
-    "- **URL:** " + r.url,
-    "- **Title (" + r.titleLength + " chars):** " + (r.title || "Missing"),
-    "- **Meta Description (" + r.metaDescriptionLength + " chars):** " + (r.metaDescription || "Missing"),
-    "- **Canonical:** " + (r.canonical || "Missing") + (r.canonicalHasUtm ? " [FLAGGED: " + r.canonicalFlags.join(", ") + "]" : " [UTM-free]"),
-    "- **Head JSON-LD @type:** " + (r.headSchemaTypes.length ? r.headSchemaTypes.join(", ") : "None"),
-    "- **Headings:** " + r.h1Count + " H1, " + r.h2Count + " H2 (" + r.questionH2Count + " question H2s)",
-    "- **Word Count:** " + r.wordCount,
-    "- **Inspected With:** Apex Flow Page & AEO Inspector (https://apexflowlabsllc.github.io/apex-flow-chrome-extension-2027.html)"
-  ].join("\n");
+function render(r) {
+  const list = el("ul", "list");
+  r.checks.forEach((c) => {
+    const li = el("li", "row");
+    const right = el("div");
+    right.append(el("strong", "", c.name), el("span", "detail", c.detail));
+    li.append(el("span", "tag " + STYLE[c.result], LABEL[c.result]), right);
+    list.append(li);
+  });
+  document.getElementById("output").replaceChildren(list);
+  const scored = r.checks.filter((c) => c.result !== "info");
+  document.getElementById("score").textContent = scored.filter((c) => c.result === "ok").length + " of " + scored.length + " OK";
+  document.querySelectorAll("button").forEach((b) => { b.disabled = false; });
 }
 
-function setStatus(msg) {
-  const el = document.getElementById("status");
-  el.textContent = msg;
-  setTimeout(() => { if (el.textContent === msg) el.textContent = ""; }, 2500);
+function markdown(r) {
+  return ["# SEO and AEO page check", "", r.page.url, ""]
+    .concat(r.checks.map((c) => "- **" + LABEL[c.result] + "** " + c.name + ": " + c.detail)).join("\n");
+}
+
+function message(text) {
+  document.getElementById("output").replaceChildren(el("div", "card", text));
+  document.getElementById("score").textContent = "No page";
+}
+
+async function copy(text) {
+  const s = document.getElementById("status");
+  try { await navigator.clipboard.writeText(text); s.textContent = "Copied."; }
+  catch (e) { s.textContent = "Copy was blocked by the browser."; }
+  setTimeout(() => { s.textContent = ""; }, 2500);
 }
 
 async function run() {
   try {
-    const tabs = await chrome.tabs.query({ active: true, currentWindow: true });
-    const tab = tabs && tabs[0];
-    if (!tab || !tab.id || !/^https?:/i.test(tab.url || "")) {
-      document.getElementById("output").innerHTML = '<div class="card"><span class="warn">Open any http:// or https:// webpage to inspect its SEO &amp; AEO metadata.</span></div>';
-      return;
-    }
-    const results = await chrome.scripting.executeScript({ target: { tabId: tab.id }, func: inspectPageInTab });
-    lastReport = results && results[0] ? results[0].result : null;
-    if (lastReport) renderReport(lastReport);
-  } catch (err) {
-    document.getElementById("output").innerHTML = '<div class="card"><span class="err">Unable to inspect this page: ' + escapeHtml(err && err.message ? err.message : String(err)) + "</span></div>";
+    const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
+    if (!tab || !tab.id || !/^https?:/i.test(tab.url || "")) { message("Open a normal web page, then click the icon again."); return; }
+    const res = await chrome.scripting.executeScript({ target: { tabId: tab.id }, func: readPage });
+    const page = res && res[0] && res[0].result;
+    if (!page) { message("This page did not return anything to check."); return; }
+    report = { checkedAt: new Date().toISOString(), page, checks: judge(page) };
+    render(report);
+  } catch (e) {
+    message("The browser does not allow extensions on this page. Try another page.");
   }
 }
 
-document.getElementById("copyJson").addEventListener("click", async () => {
-  if (!lastReport) return;
-  await navigator.clipboard.writeText(JSON.stringify(lastReport, null, 2));
-  setStatus("Copied JSON AEO audit to clipboard.");
-});
-
-document.getElementById("copyMd").addEventListener("click", async () => {
-  if (!lastReport) return;
-  await navigator.clipboard.writeText(toMarkdown(lastReport));
-  setStatus("Copied Markdown AEO audit to clipboard.");
-});
-
+document.getElementById("copyJson").addEventListener("click", () => report && copy(JSON.stringify(report, null, 2)));
+document.getElementById("copyMd").addEventListener("click", () => report && copy(markdown(report)));
 run();

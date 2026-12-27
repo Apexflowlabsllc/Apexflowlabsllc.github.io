@@ -1,0 +1,30 @@
+check,sites,sites_checked,percent,range_95_percent
+any schema,127,162,78,71 to 84
+LocalBusiness family schema,76,162,47,39 to 55
+FAQPage schema,29,162,18,13 to 25
+broken schema,1,162,1,0 to 3
+no meta description,23,162,14,10 to 20
+description over 165,36,162,22,17 to 29
+no title,1,162,1,0 to 3
+no canonical,19,162,12,8 to 18
+no H1,27,162,17,12 to 23
+more than one H1,21,162,13,9 to 19
+exactly one H1,114,162,70,63 to 77
+question heading,81,162,50,42 to 58
+image without alt attribute,30,162,19,13 to 25
+tap to call link,129,162,80,73 to 85
+share picture,100,162,62,54 to 69
+noindex,0,162,0,0 to 2
+https,157,162,97,93 to 99
+robots.txt present,154,162,95,91 to 97
+llms.txt,56,162,35,28 to 42
+blocks Googlebot,0,162,0,0 to 2
+blocks OAI-SearchBot,0,162,0,0 to 2
+blocks GPTBot,3,162,2,1 to 5
+blocks PerplexityBot,0,162,0,0 to 2
+blocks ClaudeBot,2,162,1,0 to 4
+blocks Google-Extended,2,162,1,0 to 4
+blocks CCBot,3,162,2,1 to 5
+raw HTML under 100 words,8,162,5,3 to 9
+raw HTML under half of rendered,6,162,4,2 to 8
+all six basics,47,162,29,23 to 36

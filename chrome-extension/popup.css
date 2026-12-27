@@ -21,3 +21,10 @@ button:hover { opacity: 0.92; }
 footer { border-top: 1px solid #233046; padding-top: 9px; font-size: 11px; color: #9aa7bd; display: flex; justify-content: space-between; gap: 8px; }
 a { color: #38bdf8; text-decoration: none; }
 a:hover { text-decoration: underline; }
+.list { list-style: none; margin: 0; padding: 0; max-height: 400px; overflow-y: auto; }
+.row { display: grid; grid-template-columns: 44px 1fr; gap: 8px; padding: 8px 2px; border-bottom: 1px solid #233046; }
+.row strong { display: block; font-size: 13px; }
+.row span.detail { color: #b4c0d4; word-break: break-word; }
+.tag { font-size: 11px; font-weight: 700; padding-top: 1px; }
+button:disabled { opacity: .5; cursor: default; }
+button:focus-visible, a:focus-visible { outline: 2px solid #e6edf7; outline-offset: 2px; }
